@@ -40,19 +40,19 @@ Salih KURT 2021 yılı Nisan ayında '1918 Ermenilerin Soykırımları' adlı ko
 Halen EPF’deki üyeliği devam etmektedir. TRTAJANS Yönetim Kurulu Başkanı olarak görevini sürdüren Salih Kurt, Yasemin KURT ile evlidir.
 
 KAYNAKÇA:
-KASSAK Komisyonu Başkanı Salih KURT Arb24 Ropörtaj verdi.
-KASSAK Komisyonu Başkanı Salih KURT Peshaver News Konuştu.
-KASSAK Komisyonu Başkanı Salih KURT Sputnik Gazetesine Röportaj verdi.
-KASSAK Komisyonu Başkanı Salih KURT Anadolu Ajansında.
-KASSAK Komisyonu Başkanı Salih KURT Haber7 de
-KASSAK Komisyonu Başkanı Salih KURT TRT DE
-KASSAK Komisyonu Başkanı Salih KURT Yeniakit Röportaj verdi.
-KASSAK Komisyonu Başkanı Salih KURT İstiklal gazetesine Röportaj
-KASSAK Komisyonu Başkanı Salih KURT kültür balıkçılığı Cumhurbaşkanlığı adaylığı
-KASSAK Komisyonu Başkanı Salih KURT, ABD sözcüsü Heather Nauert ile görüşmeyi reddetti.
-KASSAK Komisyonu Başkanı Salih KURT  68 Sayfalık BM Raporunda Yer Aldı
-TRTAJANS yönetim kurulu başkanı Salih KURT OECD iş formunda konuştu oecd forum-org
-TRTAJANS ekibi Lüleburgaz Belediye Başkanı Emin Halebak ile Dünya Barışı için (Kentim Kendim magazine)
+
+[KASSAK Komisyonu Başkanı Salih KURT Arb24 Ropörtaj verdi.](https://www.youtube.com/watch?v=WxK41oSeIGQ)KASSAK Komisyonu Başkanı Salih KURT Peshaver News Konuştu.
+KASSAK Komisyonu Başkanı Salih KURT [Sputnik Gazetesine konuştu.](https://trtajans.az/images/Button/Sputnik%20%C4%B0srail.pdf)
+KASSAK Komisyonu Başkanı Salih KURT [Anadolu Ajansında.](https://www.aa.com.tr/tr/dunya/ermenistanin-karabagda-isledigi-savas-suclarini-arastirmak-icin-komisyon-kuruldu/2216248)
+KASSAK Komisyonu Başkanı Salih KURT [Haber7 de](https://www.haber7.com/yasam/haber/3118323-kassak-yonetimi-cumhurbaskani-erdogandan-randevu-istedi)
+KASSAK Komisyonu Başkanı Salih KURT [TRT DE](https://www.trtavaz.com.tr/haber/tur/avrasyadan/ermenistanin-karabagda-isledigi-savas-suclarini-arastirmak-icin-komisyon-kurul/6080551301a30a151076b127)
+KASSAK Komisyonu Başkanı Salih KURT [Yeniakit Röportaj verdi.](https://www.yeniakit.com.tr/haber/kassak-uyelerinden-birlik-mesaji-1545079.html)
+KASSAK Komisyonu Başkanı Salih KURT [İstiklal gazetesine Röportaj](https://www.istiklal.com.tr/haber/tarihi-gercekleri-gun-yuzune-cikartacagiz/625291)
+KASSAK Komisyonu Başkanı Salih KURT [EAS AquaCulture Başkanlık adaylığı](https://www.wotju.com/EasAqua.pdf#page=8)
+KASSAK Komisyonu Başkanı Salih KURT, [ABD sözcüsü Heather Nauert ile görüşmeyi reddetti.](https://www.yeniakit.com.tr/haber/kassak-faaliyetleri-abd-raporunda-1588751.html)
+KASSAK Komisyonu Başkanı Salih KURT  [68 Sayfalık BM Raporunda Yer Aldı](https://www.wotju.com/images/Decument/BM.pdf#page=36)
+TRTAJANS yönetim kurulu başkanı Salih KURT [OECD iş formunda konuştu oecd forum-org](https://www.oecd-forum.org/users/209667-salih-kurt)
+TRTAJANS ekibi Lüleburgaz Belediye Başkanı [Emin Halebak ile Dünya Barışı için (Kentim Kendim magazine)](https://www.docdroid.net/72yZbHP/kentim-kendim-dergisi-29-sayi-pdf#page=40)
 
 ^ "KASSAK Komisyonu Başkanı Salih KURT Arb24 Ropörtaj verdi". Peshaver News. 28 Nisan 2021. Erişim tarihi: 30 Temmuz 2021.
 ^ "'President Salih KURT' 'Tarihi gerçekleri ortaya çıkaracağız". Anadolu Ajansı. 21 Nisan 2021. Erişim tarihi: 28 Nisan 2021.
