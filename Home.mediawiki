@@ -18,7 +18,7 @@ Doğum yeri = Trabzon, Türkiye
 Doğum adı = Salih KURT
 
 Eşi =
-
+> (https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Karabakh_Invistigation.jpg/220px-Karabakh_Invistigation.jpg)
 Yasemin Kurt (e. 2013)
 Çocukları = [İsmail KURT]] (2013)
 öğrenim = K.T.Ü Bilgisayar Teknolojileri dini = İslam websitesi = [1][2] meslek = Üst Düzey Yönetici USSAK - KASSAK Komisyonu Başkanıdır.
@@ -53,4 +53,4 @@ TRTAJANS ekibi Lüleburgaz Belediye Başkanı Emin Halebak ile Dünya Barışı 
 
 ^ "KASSAK Komisyonu Başkanı Salih KURT Arb24 Ropörtaj verdi". Peshaver News. 28 Nisan 2021. Erişim tarihi: 30 Temmuz 2021.
 ^ "'President Salih KURT' 'Tarihi gerçekleri ortaya çıkaracağız". Anadolu Ajansı. 21 Nisan 2021. Erişim tarihi: 28 Nisan 2021.
-Kategori: 21. Yüzyılın sivil toplum liderlerindendir.Ankara Biyografi![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Karabakh_Invistigation.jpg/220px-Karabakh_Invistigation.jpg)
+Kategori: 21. Yüzyılın sivil toplum liderlerindendir.Ankara Biyografi![]
